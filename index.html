@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة الذكاء الاصطناعي في التعليم | EdTech AI Hub</title>
+    <style>
+        @import url('https://googleapis.com');
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #2d3436;
+            line-height: 1.6;
+        }
+
+        /* القائمة العلوية */
+        header {
+            background: linear-gradient(135deg, #1e3799, #0984e3);
+            color: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 1.5rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 20px;
+            font-weight: 600;
+            transition: opacity 0.3s;
+        }
+
+        nav a:hover {
+            opacity: 0.8;
+        }
+
+        /* القسم الترحيبي */
+        .hero {
+            background-color: #ffffff;
+            text-align: center;
+            padding: 60px 20px;
+            border-bottom: 1px solid #dfe6e9;
+        }
+
+        .hero h2 {
+            font-size: 2.2rem;
+            color: #1e3799;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 700px;
+            margin: 0 auto 25px;
+            color: #636e72;
+            font-size: 1.1rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #0984e3;
+            color: white;
+            padding: 10px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #1e3799;
+        }
+
+        /* شبكة الأدوات */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #2d3436;
+            font-size: 1.8rem;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+            border-top: 4px solid #0984e3;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .tag {
+            display: inline-block;
+            background: #e1f5fe;
+            color: #0288d1;
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #1e3799;
+        }
+
+        .card p {
+            color: #636e72;
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+        }
+
+        /* التذييل */
+        footer {
+            background-color: #2d3436;
+            color: white;
+            text-align: center;
+            padding: 25px 20px;
+            margin-top: 50px;
+        }
+
+        footer p {
+            margin: 5px 0;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>بوابة تكنولوجيا التعليم الذكية</h1>
+        <nav>
+            <a href="#tools">الأدوات التعليمية</a>
+            <a href="#about">عن المنصة</a>
+            <a href="#contact">تواصل معنا</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>توظيف الذكاء الاصطناعي في البيئة الصفية</h2>
+        <p>دليلك التربوي والتقني لاستكشاف أحدث أدوات الذكاء الاصطناعي التي تساعد المعلمين والطلبة على تصميم تجارب تعليمية تفاعلية ومبتكرة.</p>
+        <a href="#tools" class="btn">استكشف الأدوات الآن</a>
+    </section>
+
+    <div class="container" id="tools">
+        <h2 class="section-title">أبرز الأدوات المقترحة للمعلمين</h2>
+        <div class="cards-grid">
+            
+            <div class="card">
+                <span class="tag">التخطيط والدروس</span>
+                <h3>MagicSchool AI</h3>
+                <p>منصة متكاملة تساعد المعلم في إعداد خطط الدروس، وصياغة الأهداف السلوكية، وتوليد أسئلة تقويمية متنوعة خلال ثوانٍ.</p>
+                <a href="#" class="btn" style="padding: 6px 18px; font-size: 0.9rem;">التوظيف التربوي</a>
+            </div>
+
+            <div class="card">
+                <span class="tag">العروض التفاعلية</span>
+                <h3>Gamma App</h3>
+                <p>أداة ذكية لتحويل النصوص والأفكار التعليمية إلى عروض تقديمية تفاعلية جذابة مدعومة بالصور والرسوم التوضيحية تلقائيًا.</p>
+                <a href="#" class="btn" style="padding: 6px 18px; font-size: 0.9rem;">التوظيف التربوي</a>
+            </div>
+
+            <div class="card">
+                <span class="tag">التقويم والاختبارات</span>
+                <h3>Quizizz AI</h3>
+                <p>توليد اختبارات تفاعلية وأنشطة تقويم تكويني مباشرة من أي نص أو ملف PDF لزيادة دافعية الطلبة نحو التعلم.</p>
+                <a href="#" class="btn" style="padding: 6px 18px; font-size: 0.9rem;">التوظيف التربوي</a>
+            </div>
+
+        </div>
+    </div>
+
+    <footer id="about">
+        <p><strong>إعداد الطالبة: حنان مازن العبادلة</strong></p>
+        <p>برنامج الماجستير في تكنولوجيا التعليم - 2026</p>
+    </footer>
+
+</body>
+</html>
